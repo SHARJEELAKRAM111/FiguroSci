@@ -1,4 +1,4 @@
-package com.huaxiahengxing.figuro_sci
+package com.huaxiahengxingsolutions.figurosci
 
 import io.flutter.embedding.android.FlutterActivity
 
